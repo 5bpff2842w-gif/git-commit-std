@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "git-commit-std"
 version = "0.1.0"
 authors = [
-  { name = "Your Name", email = "your-email@example.com" }
+  { name = "5bpff2842w-gif", email = "1641678425@qq.com" }
 ]
 description = "A lightweight CLI tool to standardize Git commit messages following Conventional Commits spec."
 readme = "README.md"

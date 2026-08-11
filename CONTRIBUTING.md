@@ -6,7 +6,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/your-username/git-commit-std.git
+git clone https://github.com/5bpff2842w-gif/git-commit-std.git
 cd git-commit-std
 
 # 创建虚拟环境
